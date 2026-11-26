@@ -1,0 +1,28 @@
+
+=================== 1. 生成下载清单（已标注 run × ENA 清单） ===================
+PRJNA644763  标注 run=123  预期=123  在 ENA 清单中找到=123  文件数=246  ✓
+PRJNA687773  标注 run=83   预期=83   在 ENA 清单中找到=83   文件数=166  ✓
+PRJNA529598  标注 run=38   预期=38   在 ENA 清单中找到=38   文件数=76   ✓
+PRJNA453621  标注 run=286  预期=286  在 ENA 清单中找到=286  文件数=286  ✓
+合计：run=530（预期 530），文件=774
+每个 run 的文件数分布（1=单端或已拼接，2=双端，3=双端+单端残留）：
+   PRJNA453621  每 run 1 个文件: 286 个 run
+   PRJNA529598  每 run 2 个文件: 38 个 run
+   PRJNA644763  每 run 2 个文件: 123 个 run
+   PRJNA687773  每 run 2 个文件: 83 个 run
+md5 列为空的文件数: 0
+示例：
+PRJNA644763	SRR12180393	ftp.sra.ebi.ac.uk/vol1/fastq/SRR121/093/SRR12180393/SRR12180393_1.fastq.gz	1afcafbe2a96e65a6267253c4055f27b
+PRJNA644763	SRR12180393	ftp.sra.ebi.ac.uk/vol1/fastq/SRR121/093/SRR12180393/SRR12180393_2.fastq.gz	3a44c86040549532249d3b3a4a0b5dd2
+PRJNA644763	SRR12180406	ftp.sra.ebi.ac.uk/vol1/fastq/SRR121/006/SRR12180406/SRR12180406_1.fastq.gz	1ba4fb70d01cdf96b04e55f7390b0875
+
+=================== 2. 下载速度测试（ENA http，最多 60 秒，不保存文件） ===================
+地址: http://ftp.sra.ebi.ac.uk/vol1/fastq/SRR121/093/SRR12180393/SRR12180393_1.fastq.gz
+已下载: 0 字节  平均速度: 0 字节/秒  HTTP: 000
+
+=================== 3. 已有文件 ===================
+尚未下载
+
+=================== 预检完成 ===================
+若第 1 节四行都是 ✓ 且第 2 节 HTTP 为 200，即可执行：
+  nohup env MODE=run NJOB=8 bash v2_01_download.sh > v2_01_run.log 2>&1 &

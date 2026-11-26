@@ -1,0 +1,5 @@
+Cohort	Paper	Samples	Motifs in matrix	Motifs with genus annotation (conf >= 0.70)	Motifs retained (coverage >= 20%)	Retained among all motifs (%)	Retained among annotated motifs (%)	Genera, motif route	Genera, standard pipeline	Shared genera	Spearman rho of delta	Same direction (%)	FDR<0.05 motif	FDR<0.05 standard	FDR<0.05 both
+PRJNA453621	Dan 2020	286	4391	1100	99	2.3	9.0	33	184	32	0.71	72.0	16	12	10
+PRJNA644763	Chen 2020	123	3246	852	128	3.9	15.0	20	135	19	0.628	74.0	3	1	1
+PRJNA687773	Huang 2021	83	3021	890	141	4.7	15.8	26	183	25	0.867	88.0	1	1	0
+PRJNA529598	Kang 2017	38	12603	3469	230	1.8	6.6	32	116	30	0.673	87.0	0	0	0

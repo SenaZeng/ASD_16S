@@ -1,0 +1,14 @@
+[1/3] 读取分级表 /mnt/hpc/home/liyafei/06_Sena/dealmortifs/silva_16s/data/tax_slv_ssu_138.1.txt
+      路径条目 12,922
+[2/3] 转换 /mnt/hpc/home/liyafei/06_Sena/dealmortifs/silva_16s/data/SILVA_138.1_SSURef_NR99_tax_silva.fasta
+      已读 100,000 条，写出 76,917 条
+      已读 200,000 条，写出 156,656 条
+      已读 300,000 条，写出 245,849 条
+      已读 400,000 条，写出 340,940 条
+      已读 500,000 条，写出 432,728 条
+[3/3] 完成
+      输入序列   510,508
+      写出序列   441,726
+      跳过明细   非细菌/古菌=58,544  太短=10,238
+      各级覆盖   d=441,726  p=441,719  c=437,442  o=428,243  f=400,642  g=369,191
+      输出文件   db/silva138.1_sintax.fa

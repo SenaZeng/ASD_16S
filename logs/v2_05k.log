@@ -1,0 +1,120 @@
+metadata.tsv：
+  PRJNA453621: 286 例　{'CTRL': 143, 'ASD': 143}
+  PRJNA529598: 38 例　{'CTRL': 20, 'ASD': 18}
+  PRJNA644763: 123 例　{'ASD': 76, 'CTRL': 47}
+  PRJNA687773: 83 例　{'CTRL': 44, 'ASD': 39}
+
+找到候选元数据文件 8 个
+
+==============================================================================
+一　文件与队列的归属（按 Run 列与 metadata.tsv 取交集，不信目录名）
+==============================================================================
+  ASD/DATA2_PRJNA644763/SraRunTable.csv
+      246 行，Run 列='Run'，编码=utf-8-sig
+      → PRJNA644763：命中 123/123 例（100%）
+  ASD/DATA3_Son2015/step2-fasta之后的流程/SraRunTable.csv
+      484 行，Run 列='run'，编码=utf-8-sig
+      与四队列无交集（可能属其他队列）
+  ASD/DATA4_Kang2017/SraRunTable.csv
+      484 行，Run 列='run'，编码=utf-8-sig
+      与四队列无交集（可能属其他队列）
+  ASD/DATA5_Evans2022/过程文件/SraRunTable-07.csv
+      346 行，Run 列='Run'，编码=utf-8-sig
+      → PRJNA453621：命中 286/286 例（100%）
+  asd_verify/03_mtt_engraft/PRJNA782533_runinfo.csv
+      79 行，Run 列='Run'，编码=utf-8-sig
+      与四队列无交集（可能属其他队列）
+  asd_verify/04_second_cohort/PRJNA758217_runinfo.csv
+      521 行，Run 列='Run'，编码=utf-8-sig
+      与四队列无交集（可能属其他队列）
+  dealmortifs/results/provenance/data4_biosample.xml
+      XML，跳过自动解析
+  dealmortifs/results/provenance/data4_runinfo.csv
+      484 行，Run 列='Run'，编码=utf-8-sig
+      → PRJNA529598：命中 38/38 例（100%）
+
+==============================================================================
+二　协变量可得性
+==============================================================================
+  PRJNA453621　（SraRunTable-07.csv，28 列）
+      年龄      —
+      性别      —
+      地域      DATASTORE region(恒定)
+      表型/诊断   diagnosis(4个取值)
+      胃肠症状    DATASTORE region(恒定)
+      用药      —
+      饮食      —
+      对照类型    —
+      BMI/体格  —
+      采样      —
+
+  PRJNA529598　（data4_runinfo.csv，47 列）
+      年龄      —
+      性别      Sex(恒定)
+      地域      —
+      表型/诊断   g1k_analysis_group(恒定)、Disease(恒定)
+      胃肠症状    Histological_Type(恒定)
+      用药      —
+      饮食      —
+      对照类型    —
+      BMI/体格  Submission(恒定)
+      采样      SampleType(恒定)、Body_Site(恒定)
+
+  PRJNA644763　（SraRunTable.csv，38 列）
+      年龄      AGE(37个取值)
+      性别      sex(2个取值)
+      地域      DATASTORE region(6个取值)、geo_loc_name_country(恒定)、geo_loc_name_country_continent(恒定)、geo_loc_name(恒定)
+      表型/诊断   —
+      胃肠症状    DATASTORE region(6个取值)
+      用药      —
+      饮食      —
+      对照类型    —
+      BMI/体格  —
+      采样      isolation_source(恒定)
+
+  PRJNA687773: 无元数据表　—— 协变量全部不可得
+==============================================================================
+三　批次字段 vs 分组（重点：PRJNA453621）
+==============================================================================
+  PRJNA453621　可匹配 286 例（ASD 143 / CTRL 143）　表：SraRunTable-07.csv
+      Experiment        286 个取值　delta=+0.310 p=5.9e-06 区段重叠=77.9% ⚠ 与分组相关
+          ASD 范围 [SRX6427459 … SRX6427712]
+          CTRL范围 [SRX6427427 … SRX6427681]
+      create_date       21 个取值　delta=-0.014 p=0.827 区段重叠=100.0% 
+          ASD 范围 [2019-07-10T11:29:00Z … 2019-07-10T11:59:00Z]
+          CTRL范围 [2019-07-10T11:29:00Z … 2019-07-10T11:59:00Z]
+
+  PRJNA529598　可匹配 38 例（ASD 18 / CTRL 20）　表：data4_runinfo.csv
+      ReleaseDate       7 个取值　delta=+0.119 p=0.533 区段重叠=83.3% 
+          ASD 范围 [2019-03-29 17:24:25 … 2019-03-29 17:24:30]
+          CTRL范围 [2019-03-29 17:24:24 … 2019-03-29 17:24:30]
+      LoadDate          30 个取值　delta=+0.014 p=0.953 区段重叠=93.1% 
+          ASD 范围 [2019-03-28 10:24:32 … 2019-03-28 10:29:46]
+          CTRL范围 [2019-03-28 10:24:42 … 2019-03-28 10:29:54]
+      Experiment        38 个取值　delta=+0.122 p=0.53 区段重叠=91.9% 
+          ASD 范围 [SRX5587019 … SRX5587450]
+          CTRL范围 [SRX5586994 … SRX5587459]
+      LibraryName       38 个取值　delta=+0.250 p=0.193 区段重叠=86.5% 
+          ASD 范围 [0a75af43.917b.4ba4.bd50.0607a68a587b … ff88e40f.2c8c.4670.bbdd.ffd35a259b3b]
+          CTRL范围 [3f8829c2.d735.4d56.98cd.cfbf6cbf2744 … ee2234a8.ac03.43de.8f3d.211a8ba34f8b]
+
+  PRJNA644763　可匹配 123 例（ASD 76 / CTRL 47）　表：SraRunTable.csv
+      Experiment        123 个取值　delta=+0.293 p=0.00654 区段重叠=82.8% ⚠ 与分组相关
+          ASD 范围 [SRX8694925 … SRX8695162]
+          CTRL范围 [SRX8694928 … SRX8695058]
+      Library Name      123 个取值　delta=-1.000 p=1.49e-20 区段重叠=0.0% ⚠ 完全分离
+          ASD 范围 [JSH0A001FSO002 … JSH0A118FS0001]
+          CTRL范围 [JSH0C004FSO001 … JSH0C141FS0001]
+      create_date       17 个取值　delta=-0.232 p=0.0267 区段重叠=50.0% ⚠ 与分组相关
+          ASD 范围 [2020-07-09T08:27:00Z … 2020-07-09T09:06:00Z]
+          CTRL范围 [2020-07-09T08:33:00Z … 2020-07-09T08:52:00Z]
+
+  PRJNA687773: 无元数据表，无法检验批次
+
+判读：
+  第三节若 453621 的 ReleaseDate / LoadDate / Instrument 之一与分组完全分离
+     → 批次差异【已确认】，Results 4 可直接写明，并指出该限制同样适用于
+        Dan 2020 已发表的属级结果。
+  若这些字段恒定或与分组无关 → 只能写『run 编号为提交批次的代理指标』，
+     不可写『已确认分批测序』。
+  第二节决定 Discussion 混杂段能写到什么程度；缺失的协变量须如实列为局限。

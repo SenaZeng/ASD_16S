@@ -1,0 +1,3 @@
+Cohort	Paper	Samples with age	ASD median age (range)	Control median age (range)	Age vs group p	Spearman rho of delta, before vs after	Same direction (%)	Median |change in delta|	FDR<0.05 unstratified	FDR<0.05 stratified	FDR<0.05 in both
+PRJNA644763	Chen 2020	110	3.80 (2.60–8.20)	4.25 (2.50–5.90)	0.025	0.976	94.7	0.02	2	1	1
+PRJNA687773	Huang 2021	74	4.31 (3.05–7.00)	5.15 (3.01–6.52)	0.0363	0.966	91.7	0.022	5	4	3

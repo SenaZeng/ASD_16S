@@ -1,0 +1,5 @@
+Cohort	Paper	ASD / control	Genera tested	Null SD of delta	Detectable |delta|, alpha=0.05	Detectable |delta|, Bonferroni
+PRJNA453621	Dan 2020	138 / 119	182	0.07	0.136	0.253
+PRJNA644763	Chen 2020	70 / 40	131	0.107	0.21	0.381
+PRJNA687773	Huang 2021	33 / 41	180	0.121	0.237	0.439
+PRJNA529598	Kang 2017	17 / 17	114	0.195	0.383	0.687

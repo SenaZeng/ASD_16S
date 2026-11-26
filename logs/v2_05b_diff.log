@@ -1,0 +1,18 @@
+判定标准：流行度≥0.1  Wilcoxon 秩和  Cliff's delta（自举1000次）  BH-FDR<0.05  DL 随机效应
+
+PRJNA644763: 检验 135 个属（ASD 76 / CTRL 47），FDR<0.05 显著 4 个
+PRJNA687773: 检验 183 个属（ASD 39 / CTRL 44），FDR<0.05 显著 5 个
+PRJNA529598: 检验 116 个属（ASD 18 / CTRL 20），FDR<0.05 显著 0 个
+PRJNA453621: 检验 184 个属（ASD 143 / CTRL 143），FDR<0.05 显著 66 个
+
+跨队列合并：219 个属
+满足「FDR<0.05 且 ≥3 个队列方向一致」：3 个
+
+属                                    合并delta        FDR     I²    队列数    同向
+----------------------------------------------------------------------------
+Parabacteroides                       -0.220   0.000245     0%      4     4
+Eggerthella                            0.252    0.00773    48%      4     4
+GCA-900066575                          0.137     0.0341     0%      4     4
+
+输出：/mnt/hpc/home/liyafei/06_Sena/asd_verify/02_baseline/genus/<项目>_diff.tsv、/mnt/hpc/home/liyafei/06_Sena/asd_verify/02_baseline/genus/meta_diff.tsv
+delta > 0 表示 ASD 组更高；I² 越大表示队列间异质性越强（可变区差异是已知来源之一）

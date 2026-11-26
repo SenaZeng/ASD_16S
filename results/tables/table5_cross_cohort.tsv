@@ -1,0 +1,7 @@
+Pair	Same 16S region	Shared genera	Half-sample agreement median (%)	2.5% (%)	97.5% (%)	Full-sample agreement (%)	Permutation null 95% (%)	Permutation p (agreement)	Spearman rho of delta	Permutation p (rho)	Weaker within-cohort agreement (%)	Determinable
+Dan 2020 ~ Chen 2020	False	121	52.5	43.7	60.2	56.2	38.0–61.2	0.284	0.048	0.717	60.7	True
+Dan 2020 ~ Huang 2021	False	150	53.5	45.9	61.8	54.7	40.0–60.0	0.387	0.172	0.136	55.7	False
+Dan 2020 ~ Kang 2017	True	110	45.5	36.3	56.0	42.7	37.3–61.8	0.304	-0.063	0.62	53.8	False
+Chen 2020 ~ Huang 2021	False	123	47.9	36.1	59.8	51.2	37.4–61.8	0.843	-0.117	0.403	55.7	False
+Chen 2020 ~ Kang 2017	False	96	42.4	31.6	54.6	39.6	37.5–61.5	0.146	-0.306	0.037	53.8	False
+Huang 2021 ~ Kang 2017	False	102	49.5	40.4	61.0	51.0	36.2–63.7	0.873	0.123	0.445	53.8	False

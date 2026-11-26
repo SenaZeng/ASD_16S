@@ -1,0 +1,58 @@
+==============================================================================
+一　PRJNA453621：提交者 diagnosis 标注 vs metadata.tsv 的 group
+==============================================================================
+  表：SraRunTable-07.csv　346 行　Run 列='Run'　diagnosis 列='diagnosis'
+  可匹配 286 例
+  diagnosis 取值分布：{'healthy': 143, 'autism spectrum disorder': 143}
+
+  交叉列表（行=提交者 diagnosis，列=我们的 group）
+    diagnosis                       ASD   CTRL
+    autism spectrum disorder        143      0
+    healthy                           0    143
+
+  可判定 286 例，其中与我们的标签一致 286 例（100.0%）
+    判为 ASD 的取值：['autism spectrum disorder']
+    判为对照的取值：['healthy']
+
+  『批次完全分离』复查
+    SRR accession 数值    delta=+1.000 p=2.11e-48 区段重叠=0.0%  ⚠ 完全分离
+    提交表行序               delta=+1.000 p=2.11e-48 区段重叠=0.0%  ⚠ 完全分离
+    对照 v2_05k：Experiment(SRX) 重叠 77.9%；create_date 重叠 100%，全部样本在同一天 30 分钟窗口内
+
+==============================================================================
+二　PRJNA644763：年龄与性别是否与分组混杂
+==============================================================================
+  可匹配 123 例（ASD 76 / CTRL 47）
+  年龄（列 'AGE'，可解析 123/123 例）
+    ASD  中位 3.80　范围 [2.60, 8.20]　n=76
+    CTRL 中位 4.20　范围 [2.50, 5.90]　n=47
+    Mann-Whitney p=0.03422　⚠ 与分组相关
+    原始取值样例：['5.3', '3', '3']
+  性别（列 'sex'）　χ² p=0.4522　无关
+    female      ASD   15　CTRL    6
+    male        ASD   61　CTRL   41
+
+==============================================================================
+三　两个 484 行、与四队列无交集的表是什么
+==============================================================================
+  ASD/DATA3_Son2015/step2-fasta之后的流程/SraRunTable.csv
+      sha256[:16]=8cff23d4af3d5acc　484 行　编码=utf-8-sig
+      列（57）：['Run', 'Assay Type', 'AvgSpotLen', 'Bases', 'BioProject', 'BioSample', 'BioSampleModel', 'Bytes', 'Center Name', 'Collection_Date', 'collection-method', 'Consent'] …
+      列 'Run' 为 accession 形式　命中：{'PRJNA529598': 38}
+      列 'BioSample' 为 accession 形式　命中：全部为 0
+      列 'Experiment' 为 accession 形式　命中：全部为 0
+      → 实际应归属 PRJNA529598（经列 'Run' 命中 38 例）
+  ASD/DATA4_Kang2017/SraRunTable.csv
+      sha256[:16]=8cff23d4af3d5acc　484 行　编码=utf-8-sig
+      列（57）：['Run', 'Assay Type', 'AvgSpotLen', 'Bases', 'BioProject', 'BioSample', 'BioSampleModel', 'Bytes', 'Center Name', 'Collection_Date', 'collection-method', 'Consent'] …
+      列 'Run' 为 accession 形式　命中：{'PRJNA529598': 38}
+      列 'BioSample' 为 accession 形式　命中：全部为 0
+      列 'Experiment' 为 accession 形式　命中：全部为 0
+      → 实际应归属 PRJNA529598（经列 'Run' 命中 38 例）
+
+判读要点：
+  一节若 diagnosis 与我们的 group 高度一致 → 标签获得独立于原文结果的第二重验证。
+  一节若 SRR 分离而行序/SRX/create_date 均不分离 → SRR 分离只是提交清单顺序，
+     『453621 批次完全混杂』这一结论不成立，须撤回。
+  二节为四队列中唯一可做的年龄/性别混杂检验，结果须写入 Discussion。
+  三节若 DATA4 那份表实为 PRJNA529598 的完整表，其协变量可补 529598 的空白。

@@ -1,0 +1,11 @@
+Cohort	Subsampled to the size of	ASD / control used	Total n	Agreement median (%)	2.5% (%)	97.5% (%)	Genera FDR<0.05 (median)
+Dan 2020	(full cohort)	138 / 119	257	75.4	69.0	80.7	69
+Dan 2020	Chen 2020	70 / 40	110	67.1	58.2	74.7	26
+Dan 2020	Huang 2021	33 / 41	74	64.0	55.5	73.0	18
+Dan 2020	Kang 2017	17 / 17	34	56.0	45.9	67.1	0
+Chen 2020	(full cohort)	70 / 40	110	60.7	52.0	68.9	2
+Chen 2020	Huang 2021	33 / 40	73	58.0	47.9	68.0	1
+Chen 2020	Kang 2017	17 / 17	34	51.3	41.4	64.7	0
+Huang 2021	(full cohort)	33 / 41	74	55.7	47.6	62.4	5
+Huang 2021	Kang 2017	17 / 17	34	50.6	40.7	60.0	1
+Kang 2017	(full cohort)	17 / 17	34	53.8	40.7	63.3	0

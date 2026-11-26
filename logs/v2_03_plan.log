@@ -1,0 +1,19 @@
+
+=================== 0. 配置 ===================
+模式=plan  并发=6  maxEE=1.0  UNOISE最小丰度=8  回贴相似度=0.97
+
+项目         端型   正向引物           反向引物           合并长度范围
+PRJNA644763    paired   CCTACGGGNGGCWGCAG      GACTACHVGGGTATCTAATCC  380–480
+PRJNA687773    paired   GTGYCAGCMGCCGCGGTAA    CCGYCAATTYMTTTRAGTTT   360–460
+PRJNA529598    paired   （无需切）        （无需切）        230–280
+PRJNA453621    merged   （无需切）        （无需切）        200–320
+
+=================== 1. 输入核对 ===================
+  PRJNA644763    样本=123  ✓
+  PRJNA687773    样本=83   ✓
+  PRJNA529598    样本=38   ✓
+  PRJNA453621    样本=286  ✓
+
+=================== 预检完成（MODE=plan，未执行） ===================
+确认无误后执行：
+  nohup env MODE=run NJOB=6 bash v2_03_denoise.sh > v2_03_run_$(date +%m%d_%H%M).log 2>&1 &

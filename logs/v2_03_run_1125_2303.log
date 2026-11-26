@@ -1,0 +1,48 @@
+nohup: ignoring input
+
+=================== 0. 配置 ===================
+模式=run  并发=6  maxEE=1.0  UNOISE最小丰度=8  回贴相似度=0.97
+
+项目         端型   正向引物           反向引物           合并长度范围
+PRJNA644763    paired   CCTACGGGNGGCWGCAG      GACTACHVGGGTATCTAATCC  380–480
+PRJNA687773    paired   GTGYCAGCMGCCGCGGTAA    CCGYCAATTYMTTTRAGTTT   360–460
+PRJNA529598    paired   （无需切）        （无需切）        230–280
+PRJNA453621    merged   （无需切）        （无需切）        200–320
+
+=================== 1. 输入核对 ===================
+  PRJNA644763    样本=123  ✓
+  PRJNA687773    样本=83   ✓
+  PRJNA529598    样本=38   ✓
+  PRJNA453621    样本=286  ✓
+
+=================== 处理 PRJNA644763（paired） ===================
+  每样本处理完成，合并去重 →
+minsize 8: 123803 sequences discarded.
+  → ASV=1920  样本=123  表：/mnt/hpc/home/liyafei/06_Sena/asd_verify/02_baseline/asv/PRJNA644763/asv_table.tsv
+
+=================== 处理 PRJNA687773（paired） ===================
+  每样本处理完成，合并去重 →
+minsize 8: 127289 sequences discarded.
+  → ASV=2216  样本=83  表：/mnt/hpc/home/liyafei/06_Sena/asd_verify/02_baseline/asv/PRJNA687773/asv_table.tsv
+
+=================== 处理 PRJNA529598（paired） ===================
+  每样本处理完成，合并去重 →
+minsize 8: 54383 sequences discarded.
+  → ASV=1253  样本=38  表：/mnt/hpc/home/liyafei/06_Sena/asd_verify/02_baseline/asv/PRJNA529598/asv_table.tsv
+
+=================== 处理 PRJNA453621（merged） ===================
+  每样本处理完成，合并去重 →
+minsize 8: 94485 sequences discarded.
+  → ASV=2063  样本=286  表：/mnt/hpc/home/liyafei/06_Sena/asd_verify/02_baseline/asv/PRJNA453621/asv_table.tsv
+
+=================== 汇总 ===================
+  PRJNA644763    ASV=1920   长度 401–428（均 414.9）
+                 留存率：切引物 98.9%  合并 70.7%  过滤 63.1%（n=123 样本）
+  PRJNA687773    ASV=2216   长度 363–377（均 372.0）
+                 留存率：切引物 93.4%  合并 88.9%  过滤 84.0%（n=83 样本）
+  PRJNA529598    ASV=1253   长度 252–254（均 252.9）
+                 留存率：切引物 100.0%  合并 98.1%  过滤 94.1%（n=38 样本）
+  PRJNA453621    ASV=2063   长度 252–255（均 252.8）
+                 留存率：切引物 100.0%  合并 100.0%  过滤 93.7%（n=286 样本）
+
+下一步 V2.4：分类学指派 → 属层面汇总 → 跨队列差异分析

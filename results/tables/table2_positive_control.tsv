@@ -1,0 +1,20 @@
+Cohort	Paper	Anchor	Type	Tested_as	Reported	delta	CI_low	CI_high	p	FDR	Verdict
+PRJNA453621	Dan 2020	Bifidobacterium	genus	Bifidobacterium	higher in ASD	0.257	0.1251	0.3965	0.0004	0.0021	replicated
+PRJNA453621	Dan 2020	Escherichia-Shigella	genus	Escherichia-Shigella	higher in ASD	0.3258	0.1974	0.4577	0.0	0.0001	replicated
+PRJNA453621	Dan 2020	Dialister	genus	Dialister	higher in ASD	0.2252	0.0932	0.361	0.0019	0.0077	replicated
+PRJNA453621	Dan 2020	Parasutterella	genus	Parasutterella	higher in ASD	0.1458	0.0026	0.2898	0.044	0.1039	same direction, n.s.
+PRJNA453621	Dan 2020	Prevotella_9	genus	Prevotella_9	lower in ASD	-0.4342	-0.5557	-0.3037	0.0	0.0	replicated
+PRJNA453621	Dan 2020	Megamonas	genus	Megamonas	lower in ASD	-0.2931	-0.4237	-0.1629	0.0001	0.0004	replicated
+PRJNA453621	Dan 2020	Ruminococcus_2	genus	Ruminococcus	lower in ASD	-0.1044	-0.2447	0.0259	0.1495	0.2925	same direction, n.s.
+PRJNA644763	Chen 2020	Observed genera	diversity	Observed genera	higher in ASD	0.1993	-0.0182	0.4054	0.0833		same direction, n.s.
+PRJNA644763	Chen 2020	Bacteroides	genus	Bacteroides	lower in ASD	-0.2814	-0.4836	-0.0678	0.0145	0.1922	same direction, n.s.
+PRJNA644763	Chen 2020	Blautia	genus	Blautia	no comparable direction	-0.4061	-0.5997	-0.2024	0.0004	0.0304	reference only
+PRJNA644763	Chen 2020	Lachnospira	genus	Lachnospira	no comparable direction	-0.1875	-0.4183	0.0322	0.1035	0.4237	reference only
+PRJNA687773	Huang 2021	Escherichia-Shigella	genus	Escherichia-Shigella	higher in ASD	0.4848	0.2357	0.6867	0.0004	0.0221	replicated
+PRJNA687773	Huang 2021	Phyllobacterium	genus	Phyllobacterium	higher in ASD	0.4531	0.2528	0.6394	0.0	0.0025	replicated
+PRJNA687773	Huang 2021	Klebsiella	genus		no comparable direction						not detected
+PRJNA687773	Huang 2021	Akkermansia	genus	Akkermansia	no comparable direction	0.0576	-0.2291	0.3341	0.6728	0.9334	reference only
+PRJNA529598	Kang 2017	Shannon	diversity	Shannon	lower in ASD	-0.2872	-0.6888	0.1282	0.1579		same direction, n.s.
+PRJNA529598	Kang 2017	Observed genera	diversity	Observed genera	lower in ASD	-0.1869	-0.5503	0.2111	0.3607		same direction, n.s.
+PRJNA529598	Kang 2017	Bifidobacterium	genus	Bifidobacterium	lower in ASD	-0.3633	-0.7301	0.0175	0.0725	0.6043	same direction, n.s.
+PRJNA529598	Kang 2017	Prevotella	genus	Prevotella_9	no comparable direction	-0.2526	-0.5779	0.0554	0.1357	0.6447	reference only

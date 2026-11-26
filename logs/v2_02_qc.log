@@ -1,0 +1,163 @@
+
+=================== 0. 环境 ===================
+seqkit   /mnt/hpc/home/liyafei/anaconda3/envs/asv_env/bin/seqkit
+awk      /usr/bin/awk
+
+=================== 1. 下载完整性（来自 sra_status.tsv） ===================
+总行数: 530
+
+状态分布（最后一列）:
+  下载失败         15
+  OK           515
+
+非 OK 的 run:
+  PRJNA529598	SRR8798488	0	0	30360	下载失败
+  PRJNA529598	SRR8798370	0	0	18710	下载失败
+  PRJNA529598	SRR8798215	0	0	40846	下载失败
+  PRJNA529598	SRR8798589	0	0	18605	下载失败
+  PRJNA453621	SRR9666883	0	0	58598	下载失败
+  PRJNA453621	SRR9666986	0	0	45169	下载失败
+  PRJNA453621	SRR9666998	0	0	56497	下载失败
+  PRJNA453621	SRR9666993	0	0	50081	下载失败
+  PRJNA453621	SRR9666994	0	0	47357	下载失败
+  PRJNA453621	SRR9666967	0	0	50664	下载失败
+  PRJNA453621	SRR9666848	0	0	51740	下载失败
+  PRJNA453621	SRR9666838	0	0	53233	下载失败
+  PRJNA453621	SRR9666798	0	0	60228	下载失败
+  PRJNA453621	SRR9666839	0	0	56400	下载失败
+  PRJNA453621	SRR9666807	0	0	55787	下载失败
+  合计 15 个
+
+每项目 run 数:
+  PRJNA453621    286
+  PRJNA529598    38
+  PRJNA644763    123
+  PRJNA687773    83
+
+读段数分位（第 4 列，若为实测读段数）:
+  PRJNA529598    n=34   min=10029     Q1=18819     中位=25171     Q3=32627     max=64926
+  PRJNA453621    n=275  min=32484     Q1=47383     中位=52134     Q3=58492     max=70833
+  PRJNA687773    n=83   min=20607     Q1=82769     中位=91868     Q3=110003    max=343465
+  PRJNA644763    n=123  min=21339     Q1=39791     中位=45968     Q3=51192     max=80565
+
+=================== 2. 文件布局与双端/单端 ===================
+  PRJNA644763    R1=123  R2=123  单端=0    占用=1.7G  →  双端
+  PRJNA687773    R1=83   R2=83   单端=0    占用=1.9G  →  双端
+  PRJNA529598    R1=34   R2=34   单端=0    占用=128M  →  双端
+  PRJNA453621    R1=0    R2=0    单端=275  占用=1.1G  →  单端
+
+=================== 3. 读长分布（每项目抽 8 个文件） ===================
+  --- PRJNA644763 (R1/单端) ---
+    SRR12180382_1.fastq.gz         reads=47205     最短=165   平均=300.5   最长=301
+    SRR12180393_1.fastq.gz         reads=41657     最短=296   平均=300.5   最长=301
+    SRR12180403_1.fastq.gz         reads=34112     最短=296   平均=300.4   最长=301
+    SRR12180404_1.fastq.gz         reads=44777     最短=192   平均=300.4   最长=301
+    SRR12180405_1.fastq.gz         reads=34733     最短=48    平均=300.4   最长=301
+    SRR12180406_1.fastq.gz         reads=40587     最短=44    平均=300.6   最长=301
+    SRR12180407_1.fastq.gz         reads=38653     最短=296   平均=300.3   最长=301
+    SRR12180408_1.fastq.gz         reads=50166     最短=35    平均=300.7   最长=301
+  --- PRJNA687773 (R1/单端) ---
+    SRR13306613_1.fastq.gz         reads=85340     最短=35    平均=300.4   最长=301
+    SRR13306614_1.fastq.gz         reads=106267    最短=35    平均=300.4   最长=301
+    SRR13306615_1.fastq.gz         reads=89965     最短=35    平均=300.3   最长=301
+    SRR13306616_1.fastq.gz         reads=153230    最短=35    平均=300.4   最长=301
+    SRR13306617_1.fastq.gz         reads=101683    最短=35    平均=300.4   最长=301
+    SRR13306618_1.fastq.gz         reads=91799     最短=35    平均=300.4   最长=301
+    SRR13306619_1.fastq.gz         reads=343465    最短=35    平均=300.4   最长=301
+    SRR13306620_1.fastq.gz         reads=84060     最短=35    平均=300.4   最长=301
+  --- PRJNA529598 (R1/单端) ---
+    SRR8798137_1.fastq.gz          reads=34697     最短=151   平均=151.0   最长=151
+    SRR8798149_1.fastq.gz          reads=64926     最短=151   平均=151.0   最长=151
+    SRR8798193_1.fastq.gz          reads=29013     最短=151   平均=151.0   最长=151
+    SRR8798205_1.fastq.gz          reads=29422     最短=151   平均=151.0   最长=151
+    SRR8798261_1.fastq.gz          reads=31830     最短=151   平均=151.0   最长=151
+    SRR8798266_1.fastq.gz          reads=20636     最短=151   平均=151.0   最长=151
+    SRR8798271_1.fastq.gz          reads=24486     最短=151   平均=151.0   最长=151
+    SRR8798285_1.fastq.gz          reads=10029     最短=151   平均=151.0   最长=151
+  --- PRJNA453621 (R1/单端) ---
+    SRR9666721.fastq.gz            reads=60267     最短=191   平均=252.8   最长=345
+    SRR9666722.fastq.gz            reads=52854     最短=191   平均=252.8   最长=350
+    SRR9666723.fastq.gz            reads=43600     最短=197   平均=252.8   最长=254
+    SRR9666724.fastq.gz            reads=49065     最短=194   平均=252.8   最长=365
+    SRR9666725.fastq.gz            reads=48421     最短=195   平均=252.8   最长=384
+    SRR9666726.fastq.gz            reads=53755     最短=197   平均=252.8   最长=385
+    SRR9666727.fastq.gz            reads=47741     最短=194   平均=252.9   最长=323
+    SRR9666728.fastq.gz            reads=50062     最短=191   平均=252.9   最长=298
+
+=================== 4. 读段起始 20 bp 的高频序列（判断引物是否保留） ===================
+  --- PRJNA644763 R1 前 20 bp，合并 8 个文件各 2000 条 ---
+       1712    0.00%  CTCCTACGGGTGGCAGCAGT
+       1662    0.00%  TCCTACGGGTGGCAGCAGTG
+       1542    0.00%  ACTCCTACGGGTGGCAGCAG
+       1321    0.00%  AGACTCCTACGGGTGGCAGC
+       1188    0.00%  GACTCCTACGGGTGGCAGCA
+        951    0.00%  CCTACGGGTGGCAGCAGTGG
+  --- PRJNA644763 R2 前 20 bp ---
+       1608  GGACTACAAGGGTATCTAAT
+       1228  GACTACAAGGGTATCTAATC
+       1176  ATGGACTACCGGGGTATCTA
+       1143  TGGACTACCGGGGTATCTAA
+        817  CATGGACTACCGGGGTATCT
+        556  ACATGGACTACTGGGGTATC
+  --- PRJNA687773 R1 前 20 bp，合并 8 个文件各 2000 条 ---
+       3803    0.00%  CCAGCAGCTGCGGTAATACG
+       3338    0.00%  TTCCAGCAGCTGCGGTAATA
+       2005    0.00%  CCAGCAGCCGCGGTAATACG
+       1760    0.00%  TTCCAGCAGCCGCGGTAATA
+        660    0.00%  CCAGCAGCTGCGGTAAAACG
+        556    0.00%  TTCCAGCAGCTGCGGTAAAA
+  --- PRJNA687773 R2 前 20 bp ---
+       2803  CCGTCAATTCTTTTGAGTTT
+       1659  CCGTCAATTCGTTTGAGTTT
+       1291  CCGTCAATTCCTTTGAGTTT
+       1238  CCGTCAATTCATTTGAGTTT
+       1005  CCGTCAATTTCTTTGAGTTT
+        848  TTCCGTCAATTCTTTTGAGT
+  --- PRJNA529598 R1 前 20 bp，合并 8 个文件各 2000 条 ---
+       4928    0.00%  TACGGAGGATCCGAGCGTTA
+       1677    0.00%  TACGTAGGGGGCAAGCGTTA
+        894    0.00%  TACGTATGGTGCAAGCGTTA
+        892    0.00%  TACGGAAGGTCCGGGCGTTA
+        885    0.00%  TACGTAGGGAGCAAGCGTTG
+        762    0.00%  TACGTAGGTGGCAAGCGTTG
+  --- PRJNA529598 R2 前 20 bp ---
+       5172  CCTGTTTGCTCCCCACGCTT
+       4554  CCTGTTTGATACCCACACTT
+        977  CCTGTTTGCTACCCACGCTT
+        886  CCTGTTCGATACCCGCACTT
+        785  CCTGTTTGCTACCCACACTT
+        558  CCTGTTTGCTCCCCACACTT
+  --- PRJNA453621 R1 前 20 bp，合并 8 个文件各 2000 条 ---
+       4744    0.00%  TACGGAGGATCCGAGCGTTA
+       1466    0.00%  TACGGAGGATGCGAGCGTTA
+       1276    0.00%  TACGTAGGGGGCAAGCGTTA
+       1142    0.00%  TACGTATGGTGCAAGCGTTA
+        954    0.00%  AACGTAGGTCACAAGCGTTG
+        926    0.00%  TACGTAGGTGGCAAGCGTTG
+
+=================== 5. 与常见 16S 引物比对（简并感知，允许读段起始前 5 bp 内出现） ===================
+  --- PRJNA644763 R1 （n=16000 条）---
+    338F      ACTCCTACGGGAGGCAGCAG     V3起  命中    302    1.9%
+    341F      CCTACGGGNGGCWGCAG        V3起  命中  14607   91.3%
+  --- PRJNA644763 R2 （n=16000 条）---
+    805R      GACTACHVGGGTATCTAATCC    V4止  命中  15186   94.9%
+    806R      GGACTACNVGGGTWTCTAAT     V4止  命中  12759   79.7%
+    806Rold   GGACTACHVGGGTWTCTAAT     V4止  命中  12749   79.7%
+  --- PRJNA687773 R1 （n=16000 条）---
+  --- PRJNA687773 R2 （n=16000 条）---
+    926R      CCGYCAATTYMTTTRAGTTT     V5止  命中   6058   37.9%
+  --- PRJNA529598 R1 （n=16000 条）---
+  --- PRJNA529598 R2 （n=16000 条）---
+  --- PRJNA453621 R1 （n=16000 条）---
+
+=================== 6. 判读要点 ===================
+  · 第 1 节 非 OK 数应为 0；若有失败 run，先补齐再去噪。
+  · 第 2 节 决定 V2.3 用双端合并还是单端。各项目可能不同，不能一刀切。
+  · 第 4 节 若 top 前缀高度集中在同一段 20 bp，说明引物未被去除 → V2.3 第一步用 cutadapt 切掉。
+             若 top 前缀分散（每条占比都很低），说明引物已被去除 → 跳过 cutadapt，直接去噪。
+  · 第 5 节 命中率 >70% 的那一对引物即为该项目实际使用的引物，据此确定可变区。
+             若 R1 命中 338F/341F 而 R2 命中 806R，则为 V3–V4；515F + 806R 为 V4。
+  · 四个项目的可变区若不一致，跨队列的 ASV 不可直接合并，只能在属/种层面汇总 —— 这一条会直接影响 V2.4 的做法。
+
+=================== 预检完成 ===================
+汇总文件：/mnt/hpc/home/liyafei/06_Sena/asd_verify/02_baseline/qc/prefix_top.tsv、/mnt/hpc/home/liyafei/06_Sena/asd_verify/02_baseline/qc/primers.tsv

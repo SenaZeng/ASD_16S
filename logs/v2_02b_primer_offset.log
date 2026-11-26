@@ -1,0 +1,94 @@
+
+=================== 引物截短量扫描（k = 5′ 端被切掉的碱基数） ===================
+项目         端 引物  k    用于匹配的序列    命中读段   占比
+--------------------------------------------------------------------------------------------
+PRJNA644763    R1  341F    0    CCTACGGGNGGCWGCAG             10589    52.9%
+PRJNA644763    R1  341F    1    CTACGGGNGGCWGCAG               7021    35.1%
+PRJNA644763    R1  341F    2    TACGGGNGGCWGCAG                3700    18.5%
+PRJNA644763    R1  341F    3    ACGGGNGGCWGCAG                    7     0.0%
+PRJNA644763    R1  341F    4    CGGGNGGCWGCAG                     1     0.0%
+PRJNA644763    R1  341F    5    GGGNGGCWGCAG                      0     0.0%
+    → 最佳 k=0，命中 10589 / 20000（52.9%）
+
+PRJNA644763    R2  805R    0    GACTACHVGGGTATCTAATCC         13678    68.4%
+PRJNA644763    R2  805R    1    ACTACHVGGGTATCTAATCC          10213    51.1%
+PRJNA644763    R2  805R    2    CTACHVGGGTATCTAATCC            3143    15.7%
+PRJNA644763    R2  805R    3    TACHVGGGTATCTAATCC               16     0.1%
+PRJNA644763    R2  805R    4    ACHVGGGTATCTAATCC                 4     0.0%
+PRJNA644763    R2  805R    5    CHVGGGTATCTAATCC                  1     0.0%
+PRJNA644763    R2  805R    6    HVGGGTATCTAATCC                   1     0.0%
+PRJNA644763    R2  805R    7    VGGGTATCTAATCC                    1     0.0%
+PRJNA644763    R2  805R    8    GGGTATCTAATCC                     0     0.0%
+    → 最佳 k=0，命中 13678 / 20000（68.4%）
+
+PRJNA687773    R1  515F    0    GTGYCAGCMGCCGCGGTAA            4467    22.3%
+PRJNA687773    R1  515F    1    TGYCAGCMGCCGCGGTAA            12396    62.0%
+PRJNA687773    R1  515F    2    GYCAGCMGCCGCGGTAA             12831    64.2%
+PRJNA687773    R1  515F    3    YCAGCMGCCGCGGTAA              12728    63.6%
+PRJNA687773    R1  515F    4    CAGCMGCCGCGGTAA                8722    43.6%
+PRJNA687773    R1  515F    5    AGCMGCCGCGGTAA                 3151    15.8%
+PRJNA687773    R1  515F    6    GCMGCCGCGGTAA                     3     0.0%
+PRJNA687773    R1  515F    7    CMGCCGCGGTAA                      0     0.0%
+    → 最佳 k=2，命中 12831 / 20000（64.2%）
+
+PRJNA687773    R2  926R    0    CCGYCAATTYMTTTRAGTTT          19575    97.9%
+PRJNA687773    R2  926R    1    CGYCAATTYMTTTRAGTTT           11807    59.0%
+PRJNA687773    R2  926R    2    GYCAATTYMTTTRAGTTT             4658    23.3%
+PRJNA687773    R2  926R    3    YCAATTYMTTTRAGTTT                26     0.1%
+PRJNA687773    R2  926R    4    CAATTYMTTTRAGTTT                  6     0.0%
+PRJNA687773    R2  926R    5    AATTYMTTTRAGTTT                   1     0.0%
+PRJNA687773    R2  926R    6    ATTYMTTTRAGTTT                    1     0.0%
+PRJNA687773    R2  926R    7    TTYMTTTRAGTTT                     0     0.0%
+PRJNA687773    R2  926R    8    TYMTTTRAGTTT                      0     0.0%
+    → 最佳 k=0，命中 19575 / 20000（97.9%）
+
+PRJNA529598    R1  515F    0    GTGYCAGCMGCCGCGGTAA               0     0.0%
+PRJNA529598    R1  515F    1    TGYCAGCMGCCGCGGTAA                0     0.0%
+PRJNA529598    R1  515F    2    GYCAGCMGCCGCGGTAA                 0     0.0%
+PRJNA529598    R1  515F    3    YCAGCMGCCGCGGTAA                  0     0.0%
+PRJNA529598    R1  515F    4    CAGCMGCCGCGGTAA                   0     0.0%
+PRJNA529598    R1  515F    5    AGCMGCCGCGGTAA                    0     0.0%
+PRJNA529598    R1  515F    6    GCMGCCGCGGTAA                     0     0.0%
+PRJNA529598    R1  515F    7    CMGCCGCGGTAA                      0     0.0%
+    → 最佳 k=-1，命中 0 / 20000（0.0%）
+
+PRJNA529598    R2  806R    0    GGACTACNVGGGTWTCTAAT              0     0.0%
+PRJNA529598    R2  806R    1    GACTACNVGGGTWTCTAAT               0     0.0%
+PRJNA529598    R2  806R    2    ACTACNVGGGTWTCTAAT                0     0.0%
+PRJNA529598    R2  806R    3    CTACNVGGGTWTCTAAT                 0     0.0%
+PRJNA529598    R2  806R    4    TACNVGGGTWTCTAAT                  0     0.0%
+PRJNA529598    R2  806R    5    ACNVGGGTWTCTAAT                   0     0.0%
+PRJNA529598    R2  806R    6    CNVGGGTWTCTAAT                    0     0.0%
+PRJNA529598    R2  806R    7    NVGGGTWTCTAAT                     0     0.0%
+PRJNA529598    R2  806R    8    VGGGTWTCTAAT                      0     0.0%
+    → 最佳 k=-1，命中 0 / 20000（0.0%）
+
+PRJNA453621    R1  515F    0    GTGYCAGCMGCCGCGGTAA               0     0.0%
+PRJNA453621    R1  515F    1    TGYCAGCMGCCGCGGTAA                0     0.0%
+PRJNA453621    R1  515F    2    GYCAGCMGCCGCGGTAA                 0     0.0%
+PRJNA453621    R1  515F    3    YCAGCMGCCGCGGTAA                  0     0.0%
+PRJNA453621    R1  515F    4    CAGCMGCCGCGGTAA                   0     0.0%
+PRJNA453621    R1  515F    5    AGCMGCCGCGGTAA                    0     0.0%
+PRJNA453621    R1  515F    6    GCMGCCGCGGTAA                     0     0.0%
+PRJNA453621    R1  515F    7    CMGCCGCGGTAA                      0     0.0%
+    → 最佳 k=-1，命中 0 / 20000（0.0%）
+
+PRJNA453621    R1  806R    0    GGACTACNVGGGTWTCTAAT              0     0.0%
+PRJNA453621    R1  806R    1    GACTACNVGGGTWTCTAAT               0     0.0%
+PRJNA453621    R1  806R    2    ACTACNVGGGTWTCTAAT                0     0.0%
+PRJNA453621    R1  806R    3    CTACNVGGGTWTCTAAT                 0     0.0%
+PRJNA453621    R1  806R    4    TACNVGGGTWTCTAAT                  0     0.0%
+PRJNA453621    R1  806R    5    ACNVGGGTWTCTAAT                   0     0.0%
+PRJNA453621    R1  806R    6    CNVGGGTWTCTAAT                    0     0.0%
+PRJNA453621    R1  806R    7    NVGGGTWTCTAAT                     0     0.0%
+PRJNA453621    R1  806R    8    VGGGTWTCTAAT                      0     0.0%
+    → 最佳 k=-1，命中 0 / 20000（0.0%）
+
+
+=================== 判读 ===================
+  · 某个 k 的命中率显著高于其余（通常 >70%），该 k 即该队列引物被截掉的碱基数。
+      k=0 → 引物完整保留，cutadapt 直接用标准引物序列。
+      k>0 → 用 引物[k:] 作为 cutadapt 的锚定接头。
+  · 所有 k 的命中率都很低（<10%）→ 引物已被完整去除，V2.3 跳过切引物。
+  · 注意 PRJNA453621 为已合并的单端序列，两条引物都在同一条读段上测（正向在 5′、
+    反向互补在 3′），此处只测 5′ 端，3′ 端另行处理。

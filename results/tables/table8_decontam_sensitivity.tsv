@@ -1,0 +1,5 @@
+Exclusion	Genera excluded	Dan 2020: FDR<0.05 / tested	Dan 2020: split-half (%)	Chen 2020: FDR<0.05 / tested	Chen 2020: split-half (%)	Huang 2021: FDR<0.05 / tested	Huang 2021: split-half (%)	Kang 2017: FDR<0.05 / tested	Kang 2017: split-half (%)	Between-cohort agreement range (%)
+No exclusion	0	69 / 182	75.4	2 / 131	60.7	5 / 180	55.7	0 / 114	53.8	42.4–53.5
+List A (Salter Table 1)	31	63 / 170	75.0	2 / 127	60.5	1 / 169	54.0	0 / 109	53.4	43.2–53.4
+List B (low-abundance Salter; primary)	28	66 / 173	75.3	2 / 130	61.0	3 / 172	54.7	0 / 112	53.8	42.4–53.5
+List C (B + Alcaligenes; post hoc)	29	66 / 173	75.3	2 / 130	61.0	2 / 171	54.4	0 / 112	53.8	42.4–53.5

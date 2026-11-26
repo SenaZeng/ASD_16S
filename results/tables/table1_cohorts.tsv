@@ -1,0 +1,5 @@
+Cohort	Source	16S region	ASD / control (deposited)	Rarefaction depth	ASD / control (after rarefaction)	Genera tested	Genera FDR<0.05	Covariates available	Sequencing batch
+PRJNA453621	Dan Z et al., Gut Microbes 2020;11(5):1246-1267	V4 (inferred)	143 / 143	41207	138 / 119	182	69	diagnosis only	not recorded
+PRJNA644763	Chen Y et al., mSphere 2020;5(6):e01044-20	V3-V4	76 / 47	20165	70 / 40	131	2	age, sex	not recorded
+PRJNA687773	Huang M et al., Front Psychiatry 2021;12:682454	V4-V5	39 / 44	59903	33 / 41	180	5	age	not recorded
+PRJNA529598	Kang D-W et al., Microbiome 2017;5:10	V4 (inferred)	18 / 20	12131	17 / 17	114	0	age, sex, GSRS etc. (ASD group only)	recorded; balanced

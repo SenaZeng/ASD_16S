@@ -1,0 +1,5 @@
+Cohort	Paper	ASD / control	Per half	Genera compared (median)	Agreement median (%)	2.5% (%)	97.5% (%)	Spearman rho median	Range includes 50%
+PRJNA453621	Dan 2020	138 / 119	69 / 59	176	75.4	69.0	80.7	0.714	False
+PRJNA644763	Chen 2020	70 / 40	35 / 20	122	60.7	52.0	68.9	0.338	False
+PRJNA687773	Huang 2021	33 / 41	16 / 20	165	55.7	47.6	62.4	0.253	True
+PRJNA529598	Kang 2017	17 / 17	8 / 8	107	53.8	40.7	63.3	0.172	True

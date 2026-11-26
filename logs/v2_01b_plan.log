@@ -1,0 +1,24 @@
+
+=================== 1. run 清单 ===================
+PRJNA644763  run=123  预期=123  ✓
+PRJNA687773  run=83   预期=83   ✓
+PRJNA529598  run=38   预期=38   ✓
+PRJNA453621  run=286  预期=286  ✓
+合计 run=530（预期 530）；有 read_count 的=530
+
+=================== 2. 工具 ===================
+[有] prefetch  prefetch : 3.2.1
+[有] fasterq-dump  fasterq-dump : 3.2.1
+[缺] pigz
+[有] gzip  gzip 1.5
+
+=================== 3. 已有进度 ===================
+PRJNA644763  已完成 run=0
+PRJNA687773  已完成 run=0
+PRJNA529598  已完成 run=0
+PRJNA453621  已完成 run=0
+合计已完成 0 / 530
+
+=================== 预检完成 ===================
+若第 1 节四行都是 ✓ 且 prefetch、fasterq-dump 都在，即可执行：
+  nohup env MODE=run NJOB=6 bash v2_01b_download_sra.sh > v2_01b_run.log 2>&1 &
